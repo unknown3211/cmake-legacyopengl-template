@@ -16,7 +16,7 @@ static void OnUpdate()
 
 int main(int argc, char** argv) 
 {
-    glutInit(&argc, argv);
+    InitGlut(argc, argv);
     Appwindow.Start(OnStart);
     Appwindow.Update(OnUpdate);
     return 0;
